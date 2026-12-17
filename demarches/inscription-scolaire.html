@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inscription scolaire · Ville de Verson</title>
+<meta name="description" content="Inscrivez votre enfant à l&#x27;école maternelle ou élémentaire de Verson en ligne, en 4 étapes.">
+<link rel="icon" type="image/png" href="../img/logo/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/charte.css">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+
+<main id="contenu">
+<section class="bandeau pale"><span class="bulle b1"></span><span class="bulle b2"></span>
+  <div class="conteneur"><nav aria-label="Fil d'Ariane"><ol class="fil"><li><a href="../index.html">Accueil</a></li><li><a href="../demarches/index.html">Je fais une démarche</a></li><li><a href="../demarches/ecole-periscolaire.html">École et périscolaire</a></li><li aria-current="page">Inscription scolaire</li></ol></nav><h1>Inscription scolaire</h1><p>Inscrivez votre enfant à l'école maternelle ou élémentaire de Verson en 4 étapes, en 10 minutes environ.</p></div>
+</section>
+<div class="conteneur">
+  <div class="infos-demarche">
+    <div class="info"><span class="rond"><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="6" r="2.5"/><circle cx="16" cy="6" r="2.5"/><circle cx="12" cy="12" r="2"/><path d="M4 20v-6a4 4 0 018 0 M12 20v-4 M12 14a4 4 0 018 0v6"/></svg></span><h2>Qui est concerné ?</h2><p>Les nouveaux élèves de maternelle et d'élémentaire. Inscriptions du 2 janvier au 30 avril 2027.</p></div>
+    <div class="info"><span class="rond"><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M14 3v5h5 M9 12h7M9 16h7"/></svg></span><h2>Pièces à fournir</h2><p>Livret de famille, justificatif de domicile, carnet de vaccination.</p></div>
+    <div class="info"><span class="rond"><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h2>Délai</h2><p>Réponse sous 10 jours par e-mail.</p></div>
+  </div>
+  <ol class="etapes" style="scroll-margin-top:110px"><li><span>L'enfant</span></li><li><span>Responsables</span></li><li><span>Pièces jointes</span></li><li><span>Validation</span></li></ol>
+  <div class="demarche" style="padding-bottom:88px">
+    <form class="formulaire" id="inscription" novalidate aria-label="Formulaire d'inscription scolaire">
+      <fieldset class="pas"><legend>Identité de l'enfant</legend>
+        <div class="champs">
+          <div class="champ"><label for="nom">Nom</label><input type="text" id="nom" name="nom" required placeholder="Nom de l&#x27;enfant"><p class="msg">Ce champ est à remplir.</p></div><div class="champ"><label for="prenom">Prénom</label><input type="text" id="prenom" name="prenom" required placeholder="Prénom de l&#x27;enfant"><p class="msg">Ce champ est à remplir.</p></div>
+          <div class="champ"><label for="naissance">Date de naissance</label><input type="date" id="naissance" name="naissance" required><p class="msg">Ce champ est à remplir.</p></div>
+          <div class="champ"><span class="lbl" id="l-sexe">Sexe</span><div class="choix" role="radiogroup" aria-labelledby="l-sexe"><label><input type="radio" name="sexe" value="Fille" required> Fille</label><label><input type="radio" name="sexe" value="Garçon"> Garçon</label></div><p class="msg">Choisissez une réponse.</p></div>
+          <div class="champ"><label for="ecole">École souhaitée</label><select id="ecole" name="ecole" required><option value="">Choisir…</option><option>École maternelle Les Coquelicots</option><option>École élémentaire Léopold Sédar Senghor</option></select><p class="msg">Ce champ est à remplir.</p></div><div class="champ"><label for="niveau">Niveau</label><select id="niveau" name="niveau" required><option value="">Choisir…</option><option>Petite section</option><option>Moyenne section</option><option>Grande section</option><option>CP</option><option>CE1</option><option>CE2</option><option>CM1</option><option>CM2</option></select><p class="msg">Ce champ est à remplir.</p></div>
+        </div>
+        <hr class="separateur"><h3 class="h3" style="margin-bottom:24px">Adresse</h3>
+        <div class="champs"><div class="champ large"><label for="adresse">Adresse du domicile</label><input type="text" id="adresse" name="adresse" required placeholder="Numéro et rue"><p class="msg">Ce champ est à remplir.</p></div><div class="champ"><label for="cp">Code postal</label><input type="text" id="cp" name="cp" required placeholder="14790"><p class="msg">Ce champ est à remplir.</p></div><div class="champ"><label for="ville">Ville</label><input type="text" id="ville" name="ville" required placeholder="Verson"><p class="msg">Ce champ est à remplir.</p></div></div>
+      </fieldset>
+      <fieldset class="pas" hidden><legend>Responsables légaux</legend>
+        <div class="champs">
+          <div class="champ"><label for="r_nom">Nom</label><input type="text" id="r_nom" name="r_nom" required><p class="msg">Ce champ est à remplir.</p></div><div class="champ"><label for="r_prenom">Prénom</label><input type="text" id="r_prenom" name="r_prenom" required><p class="msg">Ce champ est à remplir.</p></div>
+          <div class="champ"><label for="r_lien">Lien avec l&#x27;enfant</label><select id="r_lien" name="r_lien" required><option value="">Choisir…</option><option>Mère</option><option>Père</option><option>Tuteur ou tutrice</option><option>Autre</option></select><p class="msg">Ce champ est à remplir.</p></div><div class="champ"><label for="r_tel">Téléphone</label><input type="tel" id="r_tel" name="r_tel" required placeholder="06 12 34 56 78"><p class="msg">Ce champ est à remplir.</p></div>
+          <div class="champ large"><label for="r_mail">E-mail</label><input type="email" id="r_mail" name="r_mail" required placeholder="nom@exemple.fr" autocomplete="email"><p class=aide>La réponse vous sera envoyée à cette adresse.</p><p class="msg">Ce champ est à remplir.</p></div>
+          <div class="champ large"><label for="r2">Second responsable (nom, téléphone) (facultatif)</label><input type="text" id="r2" name="r2"><p class="msg">Ce champ est à remplir.</p></div>
+        </div>
+      </fieldset>
+      <fieldset class="pas" hidden><legend>Pièces jointes</legend>
+        <p>Vous pouvez aussi les apporter à l'accueil de la mairie.</p>
+        <div class="champs"><div class="champ large"><span class="lbl">Livret de famille</span><label class="depot" data-module="depot"><span class="rond"><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></svg></span><span><b>Ajouter un fichier</b><br><small>PDF, JPG ou PNG · 5 Mo maximum</small><br><span class="nom"></span></span><input type="file" name="pj_livret" accept=".pdf,.jpg,.jpeg,.png"></label></div><div class="champ large"><span class="lbl">Justificatif de domicile de moins de 3 mois</span><label class="depot" data-module="depot"><span class="rond"><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></svg></span><span><b>Ajouter un fichier</b><br><small>PDF, JPG ou PNG · 5 Mo maximum</small><br><span class="nom"></span></span><input type="file" name="pj_domicile" accept=".pdf,.jpg,.jpeg,.png"></label></div><div class="champ large"><span class="lbl">Pages vaccinations du carnet de santé</span><label class="depot" data-module="depot"><span class="rond"><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></svg></span><span><b>Ajouter un fichier</b><br><small>PDF, JPG ou PNG · 5 Mo maximum</small><br><span class="nom"></span></span><input type="file" name="pj_vaccins" accept=".pdf,.jpg,.jpeg,.png"></label></div></div>
+      </fieldset>
+      <fieldset class="pas" hidden><legend>Vérifiez et envoyez</legend>
+        <dl class="recap" data-recap></dl>
+        <div class="champ" style="margin-top:24px"><label style="display:flex;gap:12px;font-weight:400"><input type="checkbox" required style="width:22px;height:22px;accent-color:var(--bleu)"> J'atteste l'exactitude des informations et j'accepte leur traitement par le service enfance de la mairie.</label><p class="msg">Cochez la case pour envoyer.</p></div>
+      </fieldset>
+      <div class="boutons-form">
+        <button type="button" class="btn contour gauche" data-prec hidden><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> Retour</button>
+        <button type="button" class="btn contour" data-brouillon>Enregistrer le brouillon</button>
+        <button type="button" class="btn" data-suiv>Continuer <svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <p class="note-brouillon" role="status"></p>
+    </form>
+    <aside class="cote">
+      <section class="aide-carte"><h2>Besoin d&#x27;aide ?</h2><p>Le service enfance vous répond.</p>
+  <p><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l3 1 1 4-2 1c1 3 3 5 6 6l1-2 4 1 1 3c-1 2-3 3-5 2C9 17 6 13 5 8 4 6 4 4 6 3z"/></svg><a class="tel" href="tel:+33231712200">02 31 71 22 00</a></p>
+  <p><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Lun.-ven. 9h-12h / 14h-17h30</p>
+  <p data-module="etat-mairie" style="font-weight:600"></p>
+  <a class="btn blanc" href="https://www.google.com/maps/dir/?api=1&amp;destination=Mairie+de+Verson+14790" target="_blank" rel="noopener">Itinéraire <svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></a></section>
+      <nav class="autres" aria-label="Autres démarches"><h2>Autres démarches</h2><ul>
+        <li><a href="https://portail.aiga.fr" target="_blank" rel="noopener">Payer la cantine en ligne <svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="../demarches/ecole-periscolaire.html#periscolaire">Réserver le périscolaire <svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="../demarches/etat-civil.html">Demander un acte d'état civil <svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="../demarches/reserver-une-salle.html">Réserver une salle <svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul></nav>
+    </aside>
+  </div>
+</div>
+</main>
+
+<script src="../arborescence.js"></script>
+<script src="../js/donnees.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/inscription.js"></script>
+</body>
+</html>

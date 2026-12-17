@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page · Ville de Verson</title>
+<meta name="description" content="Page de la ville de Verson.">
+<link rel="icon" type="image/png" href="img/logo/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/charte.css">
+<link rel="stylesheet" href="css/site.css">
+<!-- Modèle unique des pages créées dans l'administration (admin/). Ne pas régénérer avec outils/generer.py. -->
+<style>
+.page-image{margin:28px 0}
+.page-image img{width:100%;border-radius:var(--rayon);box-shadow:var(--ombre)}
+.page-image figcaption{font-size:14px;color:var(--gris);margin-top:8px}
+.prose h2{margin:1.4em 0 .5em}
+</style>
+</head>
+<body>
+
+<main id="contenu">
+<div data-module="page">
+<section class="bandeau pale"><span class="bulle b1"></span><span class="bulle b2"></span>
+  <div class="conteneur"><nav aria-label="Fil d'Ariane"><ol class="fil" data-fil><li><a href="index.html">Accueil</a></li></ol></nav><h1 data-titre></h1><p data-intro></p></div>
+</section>
+<section class="section"><div class="conteneur deux-col">
+  <article class="prose" data-contenu></article>
+  <aside class="cote" data-cote></aside>
+</div></section>
+</div>
+</main>
+
+<script src="arborescence.js"></script>
+<script src="js/donnees.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

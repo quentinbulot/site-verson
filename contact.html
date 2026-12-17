@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · Ville de Verson</title>
+<meta name="description" content="Écrire à la mairie de Verson.">
+<link rel="icon" type="image/png" href="img/logo/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/charte.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<main id="contenu">
+<section class="bandeau pale"><span class="bulle b1"></span><span class="bulle b2"></span>
+  <div class="conteneur"><nav aria-label="Fil d'Ariane"><ol class="fil"><li><a href="index.html">Accueil</a></li><li aria-current="page">Contact</li></ol></nav><h1>Contact</h1><p>Une question, une suggestion ? Écrivez-nous : nous répondons sous 5 jours ouvrés.</p></div>
+</section>
+<section class="section"><div class="conteneur demarche">
+  <form class="formulaire" data-module="demo" novalidate data-merci="Merci, votre message est envoyé." aria-label="Formulaire de contact">
+  <div class="champs"><div class="champ"><label for="c_nom">Nom et prénom</label><input type="text" id="c_nom" name="c_nom" required><p class="msg">Ce champ est à remplir.</p></div><div class="champ"><label for="c_mail">E-mail</label><input type="email" id="c_mail" name="c_mail" required autocomplete="email"><p class="msg">Ce champ est à remplir.</p></div><div class="champ large"><label for="c_sujet">Sujet</label><select id="c_sujet" name="c_sujet" required><option value="">Choisir…</option><option>Démarche</option><option>École et périscolaire</option><option>Voirie et travaux</option><option>Associations</option><option>Proposer un événement</option><option>Autre</option></select><p class="msg">Ce champ est à remplir.</p></div><div class="champ large"><label for="c_msg">Votre message</label><textarea id="c_msg" name="c_msg" required></textarea><p class="msg">Ce champ est à remplir.</p></div></div>
+  <div class="boutons-form"><button class="btn" type="submit">Envoyer le message <svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+</form>
+  <aside class="cote"><section class="aide-carte"><h2>Ou appelez-nous</h2><p>L&#x27;accueil de la mairie vous répond.</p>
+  <p><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l3 1 1 4-2 1c1 3 3 5 6 6l1-2 4 1 1 3c-1 2-3 3-5 2C9 17 6 13 5 8 4 6 4 4 6 3z"/></svg><a class="tel" href="tel:+33231712200">02 31 71 22 00</a></p>
+  <p><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Lun.-ven. 9h-12h / 14h-17h30</p>
+  <p data-module="etat-mairie" style="font-weight:600"></p>
+  <a class="btn blanc" href="https://www.google.com/maps/dir/?api=1&amp;destination=Mairie+de+Verson+14790" target="_blank" rel="noopener">Itinéraire <svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></a></section></aside>
+</div></section>
+</main>
+
+<script src="arborescence.js"></script>
+<script src="js/donnees.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

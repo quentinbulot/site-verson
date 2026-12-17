@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réserver une salle · Ville de Verson</title>
+<meta name="description" content="Salle polyvalente, salle des fêtes, salles de réunion : tarifs et demande en ligne.">
+<link rel="icon" type="image/png" href="../img/logo/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/charte.css">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+
+<main id="contenu">
+<section class="bandeau pale"><span class="bulle b1"></span><span class="bulle b2"></span>
+  <div class="conteneur"><nav aria-label="Fil d'Ariane"><ol class="fil"><li><a href="../index.html">Accueil</a></li><li><a href="../demarches/index.html">Je fais une démarche</a></li><li aria-current="page">Réserver une salle</li></ol></nav><h1>Réserver une salle</h1><p>Salle polyvalente, salle des fêtes, salles de réunion : tarifs et demande en ligne.</p></div>
+</section>
+<div class="section"><div class="conteneur deux-col">
+  <div class="prose">
+<div class="cartes">
+  <div class="carte" style="--c:var(--bleu)"><span class="rond"><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10h14v11M3 10l9-6 9 6M8 13v5M12 13v5M16 13v5"/></svg></span><h3>Salle polyvalente</h3><p>300 personnes · cuisine équipée · 380 € le week-end pour les Versonnais.</p></div>
+  <div class="carte" style="--c:var(--corail)"><span class="rond"><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="6" r="2.5"/><circle cx="16" cy="6" r="2.5"/><circle cx="12" cy="12" r="2"/><path d="M4 20v-6a4 4 0 018 0 M12 20v-4 M12 14a4 4 0 018 0v6"/></svg></span><h3>Salle des fêtes</h3><p>120 personnes · 220 € le week-end.</p></div>
+  <div class="carte" style="--c:var(--lagon)"><span class="rond"><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c1-4 11-4 12 0 M10 20c1-4 11-4 12 0"/></svg></span><h3>Salles de réunion</h3><p>20 personnes · gratuites pour les associations de Verson.</p></div>
+</div>
+<div class="photo" style="--p2:var(--bleu);aspect-ratio:16/7;border-radius:20px;margin:20px 0"><span class="soleil"></span><img src="../img/photos/ateliers-odon-salle-pierre-hebert.jpg" alt="les Ateliers de l&#x27;Odon, salle Pierre Hébert © Charly Broyez" loading="lazy"><span class=legende>Photo : les Ateliers de l&#x27;Odon, salle Pierre Hébert © Charly Broyez</span></div>
+<h2>Faire une demande</h2>
+<p>La mairie vous confirme la disponibilité sous 5 jours. Tarifs d'exemple, à mettre à jour.</p>
+<form class="formulaire" data-module="demo" novalidate data-merci="Merci, votre demande de réservation est envoyée." aria-label="Demande de réservation">
+  <div class="champs"><div class="champ"><label for="s_salle">Salle</label><select id="s_salle" name="s_salle" required><option value="">Choisir…</option><option>Salle polyvalente</option><option>Salle des fêtes</option><option>Salle de réunion</option></select><p class="msg">Ce champ est à remplir.</p></div><div class="champ"><label for="s_date">Date souhaitée</label><input type="date" id="s_date" name="s_date" required><p class="msg">Ce champ est à remplir.</p></div><div class="champ"><label for="s_nb">Nombre de personnes</label><input type="number" id="s_nb" name="s_nb" required><p class="msg">Ce champ est à remplir.</p></div><div class="champ"><label for="s_type">Type d&#x27;événement</label><select id="s_type" name="s_type" required><option value="">Choisir…</option><option>Fête familiale</option><option>Association</option><option>Réunion</option><option>Autre</option></select><p class="msg">Ce champ est à remplir.</p></div><div class="champ"><label for="s_nom">Nom et prénom</label><input type="text" id="s_nom" name="s_nom" required><p class="msg">Ce champ est à remplir.</p></div><div class="champ"><label for="s_mail">E-mail</label><input type="email" id="s_mail" name="s_mail" required autocomplete="email"><p class="msg">Ce champ est à remplir.</p></div></div>
+  <div class="boutons-form"><button class="btn" type="submit">Envoyer la demande <svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+</form>
+</div>
+  <aside class="cote"><section class="aide-carte"><h2>Besoin d&#x27;aide ?</h2><p>L&#x27;accueil de la mairie vous répond.</p>
+  <p><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l3 1 1 4-2 1c1 3 3 5 6 6l1-2 4 1 1 3c-1 2-3 3-5 2C9 17 6 13 5 8 4 6 4 4 6 3z"/></svg><a class="tel" href="tel:+33231712200">02 31 71 22 00</a></p>
+  <p><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Lun.-ven. 9h-12h / 14h-17h30</p>
+  <p data-module="etat-mairie" style="font-weight:600"></p>
+  <a class="btn blanc" href="https://www.google.com/maps/dir/?api=1&amp;destination=Mairie+de+Verson+14790" target="_blank" rel="noopener">Itinéraire <svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></a></section><nav class="autres" aria-label="Dans cette rubrique"><h2>Dans la rubrique</h2><ul><li><a href="../demarches/etat-civil.html">État civil et papiers <svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="../demarches/ecole-periscolaire.html">École, cantine et périscolaire <svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="../demarches/inscription-scolaire.html">Inscription scolaire <svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="../demarches/urbanisme.html">Urbanisme et travaux <svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="../demarches/aides-solidarite.html">Aides et solidarité <svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="../demarches/securite-urgences.html">Sécurité et urgences <svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul></nav></aside>
+</div></div>
+</main>
+
+<script src="../arborescence.js"></script>
+<script src="../js/donnees.js"></script>
+<script src="../js/site.js"></script>
+</body>
+</html>

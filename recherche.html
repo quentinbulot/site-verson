@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recherche · Ville de Verson</title>
+<meta name="description" content="Rechercher une page, une démarche, un événement ou une actualité sur le site de Verson.">
+<link rel="icon" type="image/png" href="img/logo/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/charte.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<main id="contenu">
+<section class="bandeau pale"><span class="bulle b1"></span><span class="bulle b2"></span>
+  <div class="conteneur"><nav aria-label="Fil d'Ariane"><ol class="fil"><li><a href="index.html">Accueil</a></li><li aria-current="page">Recherche</li></ol></nav><h1>Recherche</h1><p>Une démarche, un événement, une actualité ? Tapez un mot.</p></div>
+</section>
+<section class="section"><div class="conteneur recherche-page" data-module="recherche">
+  <form class="recherche" role="search" onsubmit="event.preventDefault()" style="animation:none;max-width:none"><label class="sr" for="q-page">Rechercher</label><input id="q-page" name="q" type="search" placeholder="Que recherchez-vous ?"><button aria-label="Rechercher"><svg class="ico " viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg></button></form>
+  <p class="nb" role="status" style="margin-top:20px;font-weight:600"></p>
+  <ul class="resultats"></ul>
+</div></section>
+</main>
+
+<script src="arborescence.js"></script>
+<script src="js/donnees.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

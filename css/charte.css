@@ -1,0 +1,56 @@
+/* =========================================================
+   Charte du site de Verson : Proposition D « Soleil et océan »
+   À inclure dans TOUTES les pages, avant css/site.css.
+   Logos : img/logo/« Logo coloré sans fond.png » (en-tête), « Logo blanc sans fond.png » (pied de page),
+           « Logo coloré fond sans arc cercle.png » (menu), favicon.png (onglet).
+   ========================================================= */
+:root{
+  /* Couleurs de la proposition D */
+  --bleu:#0057D9;        /* couleur principale (proche du logo) */
+  --bleu-clair:#7FB2FF;
+  --bleu-pale:#E8F0FF;
+  --corail:#FF6B35;
+  --soleil:#FFC83D;      /* jaune soleil : soulignements, événement du moment */
+  --lagon:#00A3A3;
+  --rose:#E04E8A;
+  --marine:#2A3F8F;
+  --nuit:#0D1B2A;        /* texte et barre du haut */
+  --sable:#FFFBF5;       /* fond des pages */
+  --blanc:#FFFFFF;
+  --trait:#D6DCE5;
+  --gris:#5B6774;        /* texte secondaire (contraste AA sur blanc et sable) */
+  --vert:#2BB673;        /* pastille « mairie ouverte » */
+  --senegal:#00853F;     /* étoile du drapeau du Sénégal (repère du menu) */
+
+  /* Une couleur par thème : les tuiles, les dates d'agenda, les étiquettes */
+  --t1:var(--bleu);--t2:var(--corail);--t3:var(--lagon);--t4:var(--rose);--t5:var(--marine);
+
+  /* Typo : titres géométriques Space Grotesk, texte Inter */
+  --titre:"Space Grotesk",system-ui,sans-serif;
+  --texte:Inter,system-ui,sans-serif;
+
+  --rayon:20px;
+  --rayon-s:12px;
+  --ombre:0 1px 2px rgba(13,27,42,.06),0 8px 24px -12px rgba(13,27,42,.18);
+  --ombre-forte:0 24px 48px -20px rgba(0,40,110,.45);
+  --ease:cubic-bezier(.7,0,.2,1);
+  --ressort:cubic-bezier(.34,1.56,.64,1);
+  --marge:max(5.5vw,20px);
+  --largeur:1280px;
+}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sable);color:var(--nuit);font:16px/1.55 var(--texte);overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+h1,h2,h3,h4{font-family:var(--titre);font-weight:700;line-height:1.08;margin:0;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0 0 .8em}
+:focus-visible{outline:3px solid var(--soleil);outline-offset:3px;border-radius:6px}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+[hidden]{display:none!important}
+::selection{background:var(--soleil);color:var(--nuit)}
+
+/* NB : pas de blocage « prefers-reduced-motion » : les PC de l'école imposent ce réglage
+   et le projet doit montrer ses animations. */
