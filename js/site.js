@@ -144,7 +144,7 @@ const bas = `<footer class="pied"><div class="conteneur">
 <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu principal">
   <button class="fermer" id="fermer" aria-label="Fermer le menu"><svg viewBox="0 0 24 24" aria-hidden="true">${IC.fermer}</svg>Menu</button>
   <nav class="panneau" aria-label="Rubriques">
-    <img class="logo-icone" src="${R}img/logo/Logo%20color%C3%A9%20fond%20sans%20arc%20cercle.png" alt="">
+    <img class="logo-icone" src="${R}img/logo/Logo%20color%C3%A9%20fond%20cercle.png" alt="">
     <form class="recherche-menu" role="search" id="form-recherche" action="${R}recherche.html">
       <label for="q" class="sr">Rechercher sur le site</label>
       <input id="q" name="q" type="search" placeholder="Que recherchez-vous ?" autocomplete="off">

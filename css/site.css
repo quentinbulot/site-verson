@@ -79,7 +79,7 @@
 .panneau>*{opacity:0;transform:translateY(24px);transition:opacity .2s,transform .2s}
 .rubs>li{opacity:0;transform:translateX(-30px);transition:opacity .2s,transform .2s}
 .menu.ouvert .panneau>*,.menu.ouvert .rubs>li{opacity:1;transform:none;transition:opacity .5s calc(.3s + var(--i,0)*.07s),transform .6s calc(.3s + var(--i,0)*.07s) var(--ease-menu)}
-.panneau .logo-icone{width:64px;height:64px;object-fit:contain;margin-bottom:20px}
+.panneau .logo-icone{width:76px;height:76px;object-fit:contain;margin-bottom:20px;background:#fff;padding:6px;border-radius:14px;box-sizing:border-box} /* logo officiel non retouché, posé sur fond blanc */
 .recherche-menu{display:flex;align-items:center;background:#fff;border-radius:40px;margin-right:12%;padding:0 8px 0 20px;color:var(--nuit)}
 .recherche-menu input{flex:1;border:0;background:none;padding:14px 0;font-size:16px;color:var(--nuit)}
 .recherche-menu input:focus{outline:none}
