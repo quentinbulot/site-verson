@@ -55,7 +55,7 @@ window.ARBO = {
       pages: [
         { titre: "Actualités", lien: "actus/actualites.html", mots: "infos nouvelles" },
         { titre: "Actualité : Reflets, Le Mensuel", lien: "kiosque.html", mots: "journal magazine bulletin" },
-        { titre: "Rester informé", lien: "actus/rester-informe.html", mots: "newsletter facebook whatsapp alerte" },
+        { titre: "Restez informés", lien: "actus/rester-informe.html", mots: "newsletter facebook whatsapp alerte" },
         { titre: "Photos et vidéos", lien: "actus/photos-videos.html", mots: "galerie" }
       ]
     }
